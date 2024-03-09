@@ -38,6 +38,8 @@ Wire is an open-source project, and contributions from the community are welcome
  1-Reporting bugs and issues on the GitHub repository.
  2-Submitting feature requests and ideas for improvement.
  3-Contributing code and documentation through pull requests.
+
+
 **Credits**
 Wire is developed and maintained by a dedicated team of developers and contributors. Special thanks to the following individuals and organizations for their contributions to the Wire project:
 
